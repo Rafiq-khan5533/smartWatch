@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartWatch Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">SmartWatch Pro</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+
+      <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Future On Your Wrist</h1>
+      <p>
+        Experience cutting-edge technology with our premium smartwatch.
+        Track fitness, monitor health, and stay connected.
+      </p>
+      <a href="#pricing" class="btn">Buy Now</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Smart Watch">
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <i class="fas fa-heartbeat"></i>
+        <h3>Heart Rate Monitor</h3>
+        <p>Track your health in real-time.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-location-dot"></i>
+        <h3>GPS Tracking</h3>
+        <p>Accurate location tracking anywhere.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-water"></i>
+        <h3>Water Resistant</h3>
+        <p>Built for everyday adventures.</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-battery-full"></i>
+        <h3>7-Day Battery</h3>
+        <p>Long-lasting performance.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="specs" id="specs">
+    <h2>Specifications</h2>
+
+    <div class="spec-grid">
+      <div>AMOLED Display</div>
+      <div>32GB Storage</div>
+      <div>Bluetooth 5.3</div>
+      <div>Fast Charging</div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="review-grid">
+
+      <div class="review-card">
+        <h4>Ahmad</h4>
+        <p>Excellent battery life and premium design.</p>
+      </div>
+
+      <div class="review-card">
+        <h4>Rafiq</h4>
+        <p>Very responsive and easy to use.</p>
+      </div>
+
+      <div class="review-card">
+        <h4>Khalid</h4>
+        <p>Best smartwatch I've used this year.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <h2>Pricing</h2>
+
+    <div class="pricing-card">
+      <h3>SmartWatch Pro</h3>
+      <p class="price">$199</p>
+      <ul>
+        <li>GPS Tracking</li>
+        <li>Health Monitoring</li>
+        <li>7-Day Battery</li>
+        <li>Premium Support</li>
+      </ul>
+
+      <button>Order Now</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 SmartWatch Pro. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+  </script>
+
+</body>
+
+</html>
